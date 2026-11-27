@@ -1,0 +1,199 @@
+#contact-us {
+    padding: 50px 0;
+    background-color: #f8f8f8;
+    text-align: center;
+}
+.contact-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.contact-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info {
+    flex: 1;
+    max-width: 500px;
+    text-align: left;
+}
+
+.contact-info h2 {
+    font-size: 32px;
+    margin-top: 10px;
+    color: #222;
+}
+
+.contact-info p {
+    color: #555;
+    font-size: 16px;
+}
+
+.contact-info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-info ul li {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+@media (max-width: 1024px) {
+    .contact-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact-info {
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-info h2 {
+        font-size: 28px;
+    }
+
+    .contact-info p,
+    .contact-info ul li {
+        font-size: 14px;
+    }
+
+    .contact-image img {
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-info h2 {
+        font-size: 24px;
+    }
+
+    .contact-info p,
+    .contact-info ul li {
+        font-size: 13px;
+    }
+
+    .contact-image img {
+        max-width: 100%;
+    }
+}
+
+
+
+/* General Fade-in Effect */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Slide-in from Left */
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Slide-in from Right */
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Zoom-in Effect */
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Stats Counter Animation */
+@keyframes countUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Initially Hide Elements */
+#Contact h2,
+#Contact p,
+#Contact ul,
+#Contact iframe,
+.contact-image img,
+.contact-info,
+.stats-section .stat-box {
+    opacity: 0;
+}
+
+/* Apply Animations */
+.fade-in-active {
+    animation: fadeIn 1.5s ease-in forwards;
+}
+
+.slide-left-active {
+    animation: slideInLeft 1.5s ease-in forwards;
+}
+
+.slide-right-active {
+    animation: slideInRight 1.5s ease-in forwards;
+}
+
+.zoom-in-active {
+    animation: zoomIn 1.5s ease-in forwards;
+}
+
+.count-up-active {
+    animation: countUp 1.5s ease-in forwards;
+}
+
+a {
+    text-decoration: none;
+    color: #212529;
+}
+.contact-container{
+    margin-bottom: 50px;
+}
+.contact-container ul li #call-button{
+    font-size: 20px;
+    margin-left: 5px;
+}

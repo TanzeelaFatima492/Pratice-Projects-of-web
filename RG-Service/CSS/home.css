@@ -1,0 +1,156 @@
+section {
+    padding-top: 50px;
+}
+
+h1 {
+    margin-top: 100px;
+}
+
+.home-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    animation: backgroundZoom 16s infinite;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+.overlay p{
+    font-size: 23px;
+}
+
+@keyframes backgroundZoom {
+    0% {
+        background-image: url('Background/Image-1.png');
+        background-size: 100%;
+    }
+
+    25% {
+        background-image: url('Background/Image-2.png');
+        background-size: 110%;
+    }
+
+    50% {
+        background-image: url('Background/Image-3.png');
+        background-size: 100%;
+    }
+
+    75% {
+        background-image: url('Background/Image-4.png');
+        background-size: 110%;
+    }
+
+    100% {
+        background-image: url('Background/Image-1.png');
+        background-size: 100%;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 24px;
+    }
+
+    .logo {
+        max-height: 60px;
+    }
+
+    .top-bar {
+        height: auto;
+        padding: 5px;
+    }
+    .home-section h1
+    {
+        margin-top: 100px;
+    }
+    .home-section {
+        height: 80vh;
+    }
+    .home-section p{
+        font-size: 0.9rem;
+        padding-bottom: 30px;
+    }
+        .overlay .btn {
+            left: 40%;
+            position: absolute;
+            transform: translate(-50%, 50%);
+            margin-top: -150px;
+        }
+}
+
+@media (max-width: 576px) {
+    .navbar-brand {
+        font-size: 22px;
+    }
+
+    .logo {
+        max-height: 50px;
+    }
+
+    .social-icon {
+        font-size: 16px;
+        margin: 0 5px;
+    }
+        .home-section p {
+            font-size: 0.9rem;
+        }
+
+    .home-section {
+        height: 70vh;
+    }
+    .overlay .btn{
+        padding-top: 20px;
+        left: 40%;
+        top: 50%;
+        position: absolute;
+        transform: translate(-50%, 50%);
+    }
+        .home-section h1 {
+            margin-top: 100px;
+        }
+}
+
+.home-section .overlay #call-button i {
+    margin-right: 10px;
+}
+
+.home-section .overlay #call-button {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+}
+
+.overlay .btn {
+    background-color: #50BA10;
+    color: rgb(28, 28, 28);
+    padding: 6px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(104, 238, 67, 0.5);
+    display: inline-block;
+    width: 200px;
+    height: 50px;
+    left: 40%;
+    position: absolute;
+}
+.overlay .btn:hover{
+    background-color: black;
+    color: white;
+}

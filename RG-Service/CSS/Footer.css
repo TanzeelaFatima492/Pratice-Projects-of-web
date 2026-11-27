@@ -1,0 +1,82 @@
+.footer {
+    background-color: #f8f9fa;
+    padding-top: 30px;
+}
+
+.footer h5 {
+    color: #333;
+    font-weight: bold;
+}
+
+.footer p {
+    color: #555;
+    font-size: 16px;
+    display: flex;
+}
+
+.footer i {
+    margin-right: 10px;
+    
+}
+footer #call-button{
+    color: #555;
+    font-size: 16px;
+
+}
+footer .copy{
+    margin-top: -70px;
+}
+
+footer .copy p{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .footer .row {
+        text-align: center;
+    }
+
+    .footer .col-md-4 {
+        margin-bottom: 20px;
+    }
+}
+
+footer #links a,
+footer #Easy-link a{
+    text-decoration: none;
+    color: #333;
+    transition: ease-in-out;
+}
+footer #links a:hover,
+footer #Easy-link a:hover{
+    color: #50BA10;
+}
+
+/* Slide-up Animation */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Initially Hide Footer */
+.footer {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+/* Activate Animation */
+.footer-visible {
+    animation: slideUp 1.5s ease-out forwards;
+}
+
